@@ -25,7 +25,7 @@ Browser capture can include calls or audio from other tabs. Choose a dedicated p
 
 ## Update the Windows app
 
-[Get the licensed beta for Windows x64](https://github.com/F1orinde/Riptide-Pulse/releases/tag/v1.9.1-beta)
+[Get the licensed beta for Windows x64](https://github.com/F1orinde/Riptide-Pulse/releases/tag/v1.9.2-beta)
 
 For 1.9.0 or older, close the mixer and download the new EXE once. Put it in a writable local folder. Existing avatar setups do not need another Unity import for this update.
 
