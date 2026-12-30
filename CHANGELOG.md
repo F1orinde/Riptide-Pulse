@@ -4,6 +4,7 @@ These milestones were reconstructed from saved builds. Version numbers identify 
 
 | Version | Change |
 | --- | --- |
+| 1.9.3 | Update now stays available during live audio and asks before stopping the mixer. |
 | 1.9.2 | Redesigned Updates with a high-contrast launch switch, a Riptide wave background and clearer action buttons. |
 | 1.9.1 | Added signed update notices, user-confirmed beta installation and a backup of the previous EXE. |
 | 1.9.0 | Added private beta activation and periodic license checks. |
