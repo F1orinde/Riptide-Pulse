@@ -1,6 +1,6 @@
 # Riptide Pulse
 
-Riptide Pulse by Florinde is a Windows mixer for PC VRChat. It can send music and microphone levels to avatar emissions while keeping the voice chat mix separate. The current build is a private beta.
+Riptide Pulse by Florinde is a Windows mixer for PC VRChat. It can send music and microphone levels to avatar emissions while keeping the voice chat mix separate. The Windows beta requires a tester license.
 
 ## What other players hear and see
 
@@ -23,9 +23,20 @@ The avatar receives bass, mid and treble levels over local OSC. To share the mix
 
 Browser capture can include calls or audio from other tabs. Choose a dedicated player when privacy matters.
 
+## Update the Windows app
+
+[Get the licensed beta for Windows x64](https://github.com/F1orinde/Riptide-Pulse/releases/tag/v1.9.1-beta)
+
+For 1.9.0 or older, close the mixer and download the new EXE once. Put it in a writable local folder. Existing avatar setups do not need another Unity import for this update.
+
+Starting with 1.9.1, the beta checks GitHub at launch. Open **Updates** in the header or tray menu to check manually or turn off launch checks. An update check requests a public version notice from GitHub. No audio, activation key or machine fingerprint is sent to GitHub.
+
+When **Update!** appears, stop the mixer and click **Update now**. Riptide downloads the replacement EXE, verifies it against the signed notice and restarts. Capture stays off until you press Start. The updater keeps a versioned .previous- backup in the same folder. If you need to roll back, exit Riptide, move the new EXE aside and rename the backup to the original filename.
+
+The release notice is signed. The Windows executable does not have an Authenticode signature.
+
 ## Beta
 
-Testers receive a Windows build and Unity integration separately. Keep license keys, product tokens and private audio out of issue reports. Include the Riptide version, Windows version, selected source types, and steps to reproduce the issue.
+Testers receive their license key and Unity integration separately. Keep license keys, product tokens and private audio out of issue reports. Include the Riptide version, Windows version, selected source types, and steps to reproduce the issue.
 
 [Explore the version history](CHANGELOG.md)
-
