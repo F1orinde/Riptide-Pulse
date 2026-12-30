@@ -4,6 +4,7 @@ These milestones were reconstructed from saved builds. Version numbers identify 
 
 | Version | Change |
 | --- | --- |
+| 1.9.4 | Tidal Wave animates the outer glow. Set separate bass, mid and treble meter colors or sync them to the glow. Glow and activation now share the mixer theme. |
 | 1.9.3 | Update now stays available during live audio and asks before stopping the mixer. |
 | 1.9.2 | Redesigned Updates with a high-contrast launch switch, a Riptide wave background and clearer action buttons. |
 | 1.9.1 | Added signed update notices, user-confirmed beta installation and a backup of the previous EXE. |

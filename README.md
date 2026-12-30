@@ -23,9 +23,13 @@ The avatar receives bass, mid and treble levels over local OSC. To share the mix
 
 Browser capture can include calls or audio from other tabs. Choose a dedicated player when privacy matters.
 
+## Try Tidal Wave
+
+Open **Glow**, choose **Tidal Wave** and click **Preview**. Adjust wave height, speed, sensitivity, smoothing and direction. Pick separate **Level bars** colors or enable **Sync level bars to glow**, then click **Save**. These settings affect the desktop window only. Your avatar and audio routing stay unchanged.
+
 ## Update the Windows app
 
-[Get the licensed beta for Windows x64](https://github.com/F1orinde/Riptide-Pulse/releases/tag/v1.9.3-beta)
+[Get the licensed beta for Windows x64](https://github.com/F1orinde/Riptide-Pulse/releases/tag/v1.9.4-beta)
 
 For 1.9.0 or older, close the mixer and download the new EXE once. Put it in a writable local folder. Existing avatar setups do not need another Unity import for this update.
 
